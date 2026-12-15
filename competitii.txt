@@ -1,0 +1,5 @@
+FUNCTIONALITATILE PROIECTULUI ENERGITRACK
+
+1. Înregistrarea și stocarea citirilor contoarelor de energie.
+2. Vizualizarea evoluției consumului energetic prin grafice și statistici.
+3. Trimiterea notificărilor automate la depășirea pragului de consum stabilit.
